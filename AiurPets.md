@@ -1,7 +1,9 @@
 # Bat
 <details>
-<summary>详细信息</summary>
-Talent Abilities
-* 额
+<summary>Infomation</summary>
+
+### Talent Abilities <br>
+* Night Soul <br>
+
 ***
 </details>
